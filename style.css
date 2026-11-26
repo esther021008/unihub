@@ -47,7 +47,7 @@ body{
 }
 .list li a:hover::after{
     width: 100%;
-    /* color:rgba(1, 154, 79, 88); */
+     border-radius: 10px;
 }
 .list li a:hover{
     color:rgba(2, 199, 102, 1);
@@ -57,6 +57,7 @@ body{
 }
 .list li a.active::after{
     width: 100%;
+    border-radius: 10px;
 }
 .logo{
     display: flex;
@@ -90,8 +91,8 @@ body{
 .hero{
     background:
         linear-gradient(
-            rgba(0,0,0,0.2),
-            rgba(0,0,0,0.2)
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
         ),
         url(images/Group\ 7.png);
     background-size: cover;
@@ -141,7 +142,6 @@ body{
 .university{
     display: flex;
     align-items: center;
-    /* padding-left: 20px; */
     gap: 15px;
     padding: 20px;
 }
@@ -176,8 +176,6 @@ body{
 }
 .linecap{
     display: flex;
-    /* justify-content: space-around; */
-    /* text-align: center; */
     margin-left: 670px;
     gap: 400px;
     padding: 2px 0px;
@@ -255,8 +253,8 @@ body{
 .footer{
     background:
         linear-gradient(
-            rgba(0,0,0,0.2),
-            rgba(0,0,0,0.2)
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
         ),
         url(images/Rectangle\ 57.png);
     background-size: cover;
@@ -288,8 +286,8 @@ body{
 .hero3{
     background:
         linear-gradient(
-            rgba(0,0,0,0.2),
-            rgba(0,0,0,0.2)
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
         ),
         url(images/Group\ 14.png);
     background-size: cover;
@@ -440,8 +438,8 @@ body{
 .hero5{
     background:
         linear-gradient(
-            rgba(0,0,0,0.2),
-            rgba(0,0,0,0.2)
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
         ),
         url(images/Group\ 15.png);
     background-size: cover;
@@ -451,7 +449,8 @@ body{
 }
 .hero6{
     font-family: "poppins",sans-serif;
-}
+} 
+
 .newsevent{
     color: white;
     font-family: "poppins",sans-serif;
@@ -590,8 +589,8 @@ body{
 .hero7{
     background:
         linear-gradient(
-            rgba(0,0,0,0.2),
-            rgba(0,0,0,0.2)
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
         ),
         url(images/Group\ 15.png);
     background-size: cover;
@@ -700,7 +699,7 @@ body{
 .fill{
     color: rgba(108, 108, 108, 1);
     font-size: 16px;
-    font-weight: 400;
+    font-weight: 500;
 
 }
 
@@ -712,9 +711,507 @@ body{
 
 .naph{
     display: flex;
-    gap: 160px;
+    gap: 12px;
 }
 
 .input1{
-    width: 200px;
+    width: 335px;
+    height: 49px;
+    border: white;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.input1:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+
+
+.inim{
+    margin-top: 13px;
+}
+
+.input2{
+    width: 232px;
+    height: 49px;
+    border: white;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.input2:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.input3{
+        width: 664px;
+        height: 85px;
+        border: white;
+        border-radius: 10px;
+        margin-top: 10px;
+        padding-left: 20px;
+}
+
+.input3:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.input4{
+        width: 664px;
+        height: 49px;
+        border: white;
+        border-radius: 10px;
+        padding-left: 20px;
+}
+
+.input4:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+
+.label1{
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.label3{
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    
+}
+
+.field3{
+    margin-top: 10px;
+}
+
+.input-wrap1{
+    display: flex;
+   border-radius: 10px;
+    box-shadow: 0 0 4px ;
+    width: 369px;
+    height: 49px;
+    border: white;
+     margin-left: 30px;
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.input-wrap2{
+    display: flex;
+   border-radius: 10px;
+    box-shadow: 0 0 4px ;
+    width: 232px;
+    height: 49px;
+    border: white;
+     margin-left: 30px;
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.input-wrap3{
+    display: flex;
+   border-radius: 10px;
+    box-shadow: 0 0 4px ;
+    width: 664px;
+    height: 100px;
+    border: white;
+     margin-left: 30px;
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.input-wrap4{
+    display: flex;
+   border-radius: 10px;
+    box-shadow: 0 0 4px ;
+    width: 664px;
+    height: 49px;
+    border: white;
+     margin-left: 30px;
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+
+.input-wrap1 input::placeholder,
+.input-wrap1 input::placeholder{
+    color: rgba(108, 108, 108, 1);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.input-wrap3 textarea::placeholder,
+.input-wrap3 textarea::placeholder{
+    color: rgba(108, 108, 108, 1);
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "poppins",sans-serif;
+}
+
+
+.input-wrap2 input::placeholder,
+.input-wrap2 input::placeholder{
+    color: rgba(108, 108, 108, 1);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.input-wrap4 input::placeholder,
+.input-wrap4 input::placeholder{
+    color: rgba(108, 108, 108, 1);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.hash{
+    color: rgba(255, 0, 0, 1);
+}
+
+.form-buttom{
+    display: flex;
+    gap: 10px;
+    background-color: rgba(2, 199, 102, 1);
+    border: white;
+    border-radius: 10px;
+    width: 684px;
+    height: 49px;
+    padding: 15px 260px;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.form-buttom p{
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.arr{
+    padding-top: 2px;
+}
+
+
+/* About section */
+.hero9{
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
+        ),
+        url(images/Group\ 25.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 333px;
+    font-family: "poppins",sans-serif;
+}
+
+.built{
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
+        ),
+        url(images/WhatsApp\ Image\ 2026-11-18\ at\ 10.46.00\ PM\ 1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 220px;
+    margin-top: 65px;
+    font-family: "poppins",sans-serif;
+}
+
+.home1{
+    display: flex;
+    gap: 15px;
+    padding-left: 40px;
+    padding-top: 30px;
+}
+
+.more-move{
+    padding-left: 30px;
+    margin-top: 20px;
+    line-height: 50px;
+}
+
+.more{
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+}
+
+.move{
+    font-size: 50px;
+    font-weight: bold;
+    color: rgba(2, 199, 102, 1);
+}
+
+.mp{
+   padding-left: 30px;
+   color: rgba(255, 255, 255, 1);
+   margin-top: 10px;
+   font-size: 16px;
+   font-weight: 100;
+}
+
+.built1{
+    display: flex;
+    gap: 15px;
+    padding-left: 400px;
+    padding-top: 30px;
+}
+
+.bustudent1{
+    font-size: 48px;
+    font-weight: bold;
+    color:rgba(5, 37, 73, 1);
+}
+
+.bustudent2{
+    font-size: 48px;
+    font-weight: bold;
+    color:rgba(0, 152, 77, 1);
+}
+
+.linds{
+    padding-top: 20px;
+}
+
+.onecoun1{
+    padding-top: 20px;
+    font-size: 32px;
+    font-weight: 500;
+    color:rgba(5, 37, 73, 1);
+}
+
+.onecoun2{
+    font-size: 32px;
+    font-weight: 500;
+    color:rgba(0, 152, 77, 1);
+}
+
+.hero10{
+    margin-top: 260px;
+    padding-left: 50px;
+    font-family: "poppins",sans-serif;
+}
+
+.stomi{
+    display: flex;
+    gap: 40px;
+}
+
+.ousto{
+    display: flex;
+    gap: 10px;
+}
+
+.ousto p{
+    font-size: 18px;
+    font-weight: bold;
+    color:rgba(2, 199, 102, 1);
+}
+
+.ousto img{
+    padding-top: 17px;
+}
+
+.howst{
+    color: rgba(5, 37, 73, 1);
+    font-size: 40px;
+    font-weight: bold;
+    padding-top: 10px;
+    line-height: 45px;
+}
+
+.explanation{
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.mis{
+    display: flex;
+    gap: 10px;
+}
+
+.mis p{
+    font-size: 18px;
+    font-weight: bold;
+    color:rgba(2, 199, 102, 1);
+}
+
+.mis img{
+    padding-top: 17px;
+}
+
+.vis{
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.vis p{
+    font-size: 18px;
+    font-weight: bold;
+    color:rgba(2, 199, 102, 1);
+}
+
+.vis img{
+    padding-top: 17px;
+}
+
+.higedu{
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 17px;
+}
+
+.hero11{
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
+        ),
+        url(images/Group\ 29.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 1103px;
+    margin-top: 40px;
+    font-family: "poppins",sans-serif;
+}
+
+.meetim{
+    display: flex;
+    padding-top: 45px;
+    padding-left: 40px;
+}
+
+.people{
+    display: flex;
+    gap: 10px;
+}
+
+.people p{
+    color:rgba(2, 199, 102, 1) ;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.people img{
+    padding-top: 15px;
+}
+
+.dev{
+    padding-top: 15px;
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 50px;
+}
+
+.mo{
+    color:rgba(255, 255, 255, 1) ;
+}
+
+.de{
+    color: rgba(2, 199, 102, 1);
+}
+
+.three{
+    color:rgba(255, 255, 255, 1) ;
+    font-size: 25px;
+    padding-top: 20px;
+    font-weight: 500;
+}
+
+.hero12{
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
+        ),
+        url(images/Group\ 30\ \(1\).png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 350px;
+    font-family: "poppins",sans-serif;
+}
+
+.yost{
+    padding-left: 40px;
+    padding-top: 40px;
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 55px;
+}
+
+.yo{
+    color:rgba(255, 255, 255, 1);
+}
+
+.st{
+    color: rgba(2, 199, 102, 1);
+}
+
+.disuni{
+    color:rgba(255, 255, 255, 1) ;
+    padding-left: 40px;
+    font-weight: bold;
+    font-size: 15px;
+    padding-top: 10px;
+    line-height: 25px;
+}
+
+.footer1{
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.0),
+            rgba(0,0,0,0.0)
+        ),
+        url(images/Rectangle\ 57.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 44px;
+    color: white;
+     font-family: "poppins",sans-serif;
+}
+
+.expuni{
+    background-color:rgba(2, 199, 102, 1) ;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 30px;
+    width: 220px;
+    height: 53px;
+    border: none;
+    display: flex;
+    padding-top: 18px;
+    padding-left: 25px;
+    gap: 5px;
+}
+
+
+.expuni a{
+    text-decoration: none;
+    color:rgba(255, 255, 255, 1) ;
+    font-size: 15px;
+    font-weight: bold;
+    padding-top: 2px;
+}
+
+.imgae{
+    padding-top: px;
 }
