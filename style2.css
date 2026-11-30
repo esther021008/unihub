@@ -1,0 +1,838 @@
+/* Responsive layout overrides */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Laptops and smaller desktops */
+@media (max-width: 1100px) {
+    .navbar {
+        gap: 30px;
+        padding: 0 20px;
+        justify-content: space-between;
+    }
+
+    .list {
+        gap: 16px;
+    }
+
+    .list li a {
+        font-size: 15px;
+    }
+
+    .box {
+        width: calc(100% - 60px);
+        margin: 30px auto;
+    }
+
+    .linecap {
+        margin: 10px 30px;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .info {
+        margin: 10px 20px;
+        text-align: center;
+    }
+
+    .unisections {
+        margin: 0 30px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .unisection {
+        width: 100%;
+        height: auto;
+        min-height: 216px;
+        padding: 12px;
+    }
+
+    .unisection br {
+        display: none;
+    }
+
+    .success {
+        gap: 30px;
+        justify-content: space-between;
+        padding: 15px 30px;
+    }
+
+    .unisectios {
+        margin: 0 30px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .unisectio {
+        width: 100%;
+        height: auto;
+        min-height: 320px;
+    }
+
+    .unisectio > img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .vies {
+        justify-content: center;
+        padding: 20px 10px;
+    }
+
+    .latest {
+        gap: 30px;
+        justify-content: space-between;
+        padding-right: 30px;
+    }
+
+    .new,
+    .newsorevent {
+        gap: 25px;
+    }
+
+    .adm,
+    .upcoming {
+        width: 100%;
+    }
+
+    .develop {
+        gap: 30px;
+        justify-content: space-between;
+        margin-left: 20px;
+    }
+
+    .built1 {
+        padding-left: 10%;
+    }
+
+    .hero10 {
+        margin-top: 100px;
+        padding: 0 30px;
+    }
+
+    .stomi {
+        gap: 25px;
+        justify-content: space-between;
+    }
+
+    .dream img {
+        max-width: 300px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    body {
+        padding-top: 115px;
+    }
+
+    .navbar {
+        height: auto;
+        min-height: 100px;
+        padding: 8px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .logo img {
+        width: 58px;
+    }
+
+    .logotext {
+        margin-left: 8px;
+    }
+
+    .hub,
+    .hub1 {
+        font-size: 27px;
+    }
+
+    .p {
+        font-size: 10px;
+    }
+
+    .list {
+        width: 100%;
+        gap: 20px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 5px 0 8px;
+        font-size: 14px;
+    }
+
+    .list li {
+        flex: 0 0 auto;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 360px;
+        padding-bottom: 10px;
+    }
+
+    .title {
+        padding: 35px 25px 10px;
+    }
+
+    .title h1 {
+        font-size: clamp(38px, 8vw, 58px);
+        line-height: 1.15;
+    }
+
+    .title p br,
+    .journey p br,
+    .mp br,
+    .explanation br,
+    .higedu br,
+    .disuni br {
+        display: none;
+    }
+
+    .box {
+        height: auto;
+        width: calc(100% - 40px);
+        flex-wrap: wrap;
+        padding: 12px;
+        gap: 0;
+    }
+
+    .university {
+        flex: 1 1 200px;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .explore {
+        padding-top: 40px;
+        margin: 0;
+    }
+
+    .discover {
+        padding: 5px 20px;
+        font-size: 25px;
+    }
+
+    .linecap {
+        margin: 12px 20px;
+    }
+
+    .linecap > img {
+        width: 160px;
+        height: auto;
+    }
+
+    .unisections {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 20px;
+    }
+
+    .hero3 {
+        height: auto;
+        min-height: 234px;
+        padding-bottom: 20px;
+    }
+
+    .home,
+    .home1 {
+        padding-left: 20px;
+    }
+
+    .success {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .journey h1 {
+        font-size: 42px;
+    }
+
+    .institution {
+        width: min(100%, 400px);
+        height: auto;
+        min-height: 130px;
+    }
+
+    .unisectios {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 20px;
+    }
+
+    .show {
+        padding-left: 20px;
+    }
+
+    .hero5,
+    .hero7 {
+        height: auto;
+        min-height: 250px;
+        padding-bottom: 25px;
+    }
+
+    .newsevent {
+        font-size: clamp(44px, 9vw, 70px);
+        padding-left: 20px;
+    }
+
+    .stay,
+    .have {
+        padding-left: 20px;
+    }
+
+    .latest {
+        flex-wrap: wrap;
+        padding-left: 20px;
+    }
+
+    .new,
+    .newsorevent {
+        flex-direction: column;
+    }
+
+    .new {
+        padding: 20px;
+    }
+
+    .even {
+        padding-top: 0;
+    }
+
+    .upcoming {
+        max-width: 100%;
+    }
+
+    .conus {
+        font-size: clamp(46px, 9vw, 65px);
+        padding-left: 20px;
+    }
+
+    .hero8 {
+        padding: 25px 20px;
+    }
+
+    .touchmessage {
+        flex-direction: column;
+    }
+
+    .touch {
+        padding-left: 0;
+        flex-wrap: wrap;
+    }
+
+    .get h1,
+    .sendus h1 {
+        font-size: 32px;
+    }
+
+    .message {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .send {
+        padding: 0 0 15px;
+    }
+
+    .naph {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .field {
+        flex: 1 1 220px;
+    }
+
+    .input-wrap1,
+    .input-wrap2,
+    .input-wrap3,
+    .input-wrap4 {
+        width: 100%;
+        margin-left: 0;
+        padding-left: 12px;
+    }
+
+    .input1,
+    .input2,
+    .input3,
+    .input4 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .label1,
+    .label3 {
+        margin-left: 0;
+    }
+
+    .form-buttom {
+        width: 100%;
+        margin-left: 0;
+        padding: 12px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero9 {
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .more-move {
+        padding-left: 20px;
+        line-height: 1.15;
+    }
+
+    .more,
+    .move {
+        font-size: clamp(32px, 7vw, 48px);
+    }
+
+    .mp {
+        padding: 0 20px;
+    }
+
+    .built {
+        height: auto;
+        min-height: 180px;
+        margin-top: 35px;
+        padding: 20px;
+    }
+
+    .built1 {
+        padding: 0;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .bustudent1,
+    .bustudent2 {
+        font-size: clamp(25px, 5vw, 40px);
+    }
+
+    .onecoun1,
+    .onecoun2 {
+        font-size: clamp(20px, 4vw, 28px);
+    }
+
+    .hero10 {
+        margin-top: 45px;
+        padding: 0 20px;
+    }
+
+    .stomi {
+        flex-wrap: wrap;
+    }
+
+    .dream {
+        display: none;
+    }
+
+    .misvis {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .howst {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .explanation {
+        max-width: 100%;
+    }
+
+    .hero11 {
+        height: auto;
+        min-height: 500px;
+        padding: 30px 20px;
+    }
+
+    .meetim {
+        padding: 0;
+    }
+
+    .dev {
+        font-size: 42px;
+        line-height: 1.1;
+    }
+
+    .three {
+        font-size: 20px;
+    }
+
+    .hero12 {
+        height: auto;
+        min-height: 300px;
+        padding: 30px 20px;
+    }
+
+    .yost,
+    .disuni {
+        padding-left: 0;
+    }
+
+    .yost {
+        font-size: 42px;
+        line-height: 1.1;
+    }
+
+    .expuni {
+        margin-left: 0;
+    }
+
+    .footer,
+    .footer1 {
+        height: auto;
+        min-height: 44px;
+    }
+
+    .develop {
+        margin: 0;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+    }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+    body {
+        padding-top: 105px;
+    }
+
+    .navbar {
+        min-height: 95px;
+        padding: 6px 1px;
+    }
+
+    .logo img {
+        width: 48px;
+    }
+
+    .hub,
+    .hub1 {
+        font-size: 23px;
+    }
+
+    .p {
+        max-width: 250px;
+        font-size: 9px;
+    }
+
+    .list {
+        gap: 16px;
+        font-size: 12px;
+    }
+
+    .list li a {
+        font-size: 12px;
+    }
+
+    .title {
+        padding: 30px 18px 10px;
+    }
+
+    .title h1 {
+        font-size: 39px;
+    }
+
+    .title p {
+        font-size: 13px;
+    }
+
+    .box {
+        width: calc(100% - 28px);
+    }
+
+    .university {
+        flex-basis: 100%;
+    }
+
+    .unisections {
+        grid-template-columns: 1fr;
+        margin: 0 16px;
+    }
+
+    .unisection {
+        min-height: 0;
+    }
+
+    .iconimage {
+        align-items: center;
+    }
+
+    .iconimage img:first-child {
+        width: 55px;
+        height: auto;
+    }
+
+    .iconimage img:last-child {
+        width: min(65%, 172px);
+        height: auto;
+    }
+
+    .linecap {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .discover {
+        font-size: 21px;
+    }
+
+    .unisectios {
+        grid-template-columns: 1fr;
+        margin: 0 16px;
+        gap: 18px;
+    }
+
+    .unisectio {
+        min-height: 0;
+        padding-bottom: 10px;
+    }
+
+    .journey h1 {
+        font-size: 35px;
+    }
+
+    .institution {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .public img,
+    .private img {
+        padding-left: 0;
+    }
+
+    .public h1,
+    .public p,
+    .private h1,
+    .private p {
+        padding-left: 0;
+        font-size: 12px;
+    }
+
+    .latest {
+        gap: 20px;
+    }
+
+    .new {
+        padding: 16px;
+    }
+
+    .conus {
+        font-size: 44px;
+    }
+
+    .have,
+    .stay {
+        font-size: 14px;
+    }
+
+    .touch {
+        display: block;
+    }
+
+    .ourhome img {
+        width: 100%;
+        height: auto;
+    }
+
+    .send {
+        gap: 12px;
+    }
+
+    .send > img {
+        width: 52px;
+        height: 52px;
+        flex: 0 0 auto;
+    }
+
+    .sendus h1 {
+        font-size: 26px;
+    }
+
+    .fill {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .input-wrap3 {
+        height: 110px;
+    }
+
+    .form-buttom {
+        gap: 8px;
+    }
+
+    .built1 {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .linds {
+        display: none;
+    }
+
+    .hero10 {
+        padding: 0 16px;
+    }
+
+    .misvis {
+        flex-direction: column;
+    }
+
+    .hero11 {
+        min-height: 380px;
+    }
+
+    .people p {
+        font-size: 13px;
+    }
+
+    .dev {
+        font-size: 36px;
+    }
+
+    .yost {
+        font-size: 36px;
+    }
+
+    .expuni {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+
+    .develop {
+        align-items: flex-start;
+        flex-direction: column;
+        font-size: 12px;
+    }
+
+    .reserve {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* Hamburger button: hidden on desktop */
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    margin: 5px 0;
+    border-radius: 3px;
+    background: #06264a;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Mobile and tablet navigation */
+@media (max-width: 768px) {
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        width: 100%;
+        min-height: 80px;
+        height: auto;
+        padding: 8px 16px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .logo {
+        text-decoration: none;
+        min-width: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex: 0 0 auto;
+        z-index: 1002;
+    }
+
+
+    /* Closed menu */
+    .navbar .list {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 10px 20px 18px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        overflow: visible;
+        white-space: normal;
+        background: #fff;
+        box-shadow: 0 8px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Open menu */
+    .navbar.is-open .list {
+        display: flex;
+    }
+
+    .navbar .list li {
+        width: 100%;
+        list-style: none;
+    }
+
+    .navbar .list li a {
+        display: block;
+        padding: 12px 4px;
+        font-size: 15px;
+    }
+
+    /* Animate hamburger into an X */
+    .navbar.is-open .menu-toggle span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .navbar.is-open .menu-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .navbar.is-open .menu-toggle span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
