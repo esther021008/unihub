@@ -1823,18 +1823,23 @@ img {
     font-size: 12px;
 }
 
-    .iconimage {
-        align-items: center;
+    .iconimage{
+    display: flex;
+    gap: 9px;
     }
+
+    /* .iconimage {
+        align-items: center;
+    } */
 
     .iconimage img:first-child {
         width: 55px;
-        height: auto;
+        height: 57px;
     }
 
     .iconimage img:last-child {
         width: min(63%, 172px);
-        height: auto;
+        height: 50px;
     }
 
     .linecap {
